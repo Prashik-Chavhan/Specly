@@ -13,6 +13,7 @@ import androidx.compose.ui.unit.dp
 import androidx.navigation3.runtime.entryProvider
 import androidx.navigation3.runtime.rememberNavBackStack
 import androidx.navigation3.ui.NavDisplay
+import com.pc.specly.ui.screens.homeScreen.HomeScreen
 
 @Composable
 fun BottomNavGraph(modifier: Modifier = Modifier) {
@@ -36,15 +37,7 @@ fun BottomNavGraph(modifier: Modifier = Modifier) {
             backStack = bottomBackStack,
             entryProvider = entryProvider {
                 entry<BottomRoute.Home> {
-                    Column(
-                        modifier = Modifier.fillMaxSize(),
-                        horizontalAlignment = Alignment.CenterHorizontally,
-                        verticalArrangement = Arrangement.Center
-                    ) {
-                        Text(
-                            text = "Welcome to Home Screen!!!"
-                        )
-                    }
+                    HomeScreen()
                 }
                 entry<BottomRoute.Hardware> {
                     Column(

@@ -16,6 +16,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.tooling.preview.Preview
@@ -36,6 +37,7 @@ fun BottomBar(
         Row(
             modifier = Modifier
                 .fillMaxWidth()
+                .shadow(1.dp, RoundedCornerShape(24.dp))
                 .background(MaterialTheme.colorScheme.surface, RoundedCornerShape(24.dp))
                 .padding(6.dp),
             horizontalArrangement = Arrangement.spacedBy(4.dp),
