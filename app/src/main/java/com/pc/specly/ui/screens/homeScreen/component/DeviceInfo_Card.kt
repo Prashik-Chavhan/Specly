@@ -54,7 +54,7 @@ fun DeviceInfo_Card(modifier: Modifier = Modifier) {
                     .fillMaxWidth(0.3f)
             ) {
                 Icon(
-                    painter = painterResource(R.drawable.icon_device),
+                    painter = painterResource(R.drawable.ic_mobile),
                     contentDescription = "Device"
                 )
             }
@@ -79,15 +79,13 @@ fun DeviceInfo_Card(modifier: Modifier = Modifier) {
                 Column(
                     verticalArrangement = Arrangement.spacedBy(5.dp)
                 ) {
-                    Text(
-                        text = "Android 14",
-                        style = MaterialTheme.typography.labelSmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    IconTextRow(
+                        R.drawable.ic_android,
+                        "Android 14"
                     )
-                    Text(
-                        text = "Patch Oct 2024",
-                        style = MaterialTheme.typography.labelSmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    IconTextRow(
+                        R.drawable.ic_security,
+                        "Patch Oct 2026"
                     )
                 }
             }
