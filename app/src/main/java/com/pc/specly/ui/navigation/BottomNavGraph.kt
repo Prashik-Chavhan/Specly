@@ -26,6 +26,7 @@ import androidx.navigation3.runtime.get
 import androidx.navigation3.runtime.metadata
 import androidx.navigation3.runtime.rememberNavBackStack
 import androidx.navigation3.ui.NavDisplay
+import com.pc.specly.ui.screens.hardwareScreen.HardwareScreen
 import com.pc.specly.ui.screens.homeScreen.HomeScreen
 
 private object TabIndexKey : NavMetadataKey<Int>
@@ -107,15 +108,7 @@ fun BottomNavGraph(modifier: Modifier = Modifier) {
                     HomeScreen()
                 }
                 entry<BottomRoute.Hardware>(metadata = tabMetadata(BottomRoute.Hardware)) {
-                    Column(
-                        modifier = Modifier.fillMaxSize(),
-                        horizontalAlignment = Alignment.CenterHorizontally,
-                        verticalArrangement = Arrangement.Center
-                    ) {
-                        Text(
-                            text = "Welcome to Hardware Screen!!!"
-                        )
-                    }
+                    HardwareScreen()
                 }
                 entry<BottomRoute.Battery>(metadata = tabMetadata(BottomRoute.Battery)) {
                     Column(

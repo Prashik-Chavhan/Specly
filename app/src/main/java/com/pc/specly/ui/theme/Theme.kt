@@ -13,23 +13,32 @@ import androidx.compose.ui.platform.LocalContext
 private val DarkColorScheme = darkColorScheme(
     background = ObsidianBlack,
     surface = CharcoalNight,
+    surfaceContainer = SlateGraphite,
     surfaceContainerHigh = SlateGraphite,
     primary = PeriwinkleSky,
+    primaryContainer = MidnightBlueTint,
+    onPrimaryContainer = PeriwinkleSky,
     secondary = PaleSteelBlue,
     onBackground = WhisperWhite,
     onSurface = WhisperWhite,
     onSurfaceVariant = CoolSilverGray,
+    outlineVariant = IronBorder,
     error = PastelCoralRed
 )
 
 private val LightColorScheme = lightColorScheme(
     background = AlabasterSnow,
     surface = PureWhite,
+    surfaceContainer = SoftCloud,
+    surfaceContainerHigh = SoftCloud,
     primary = CobaltBlue,
+    primaryContainer = IceBlueTint,
+    onPrimaryContainer = CobaltBlue,
     secondary = MutedDenim,
     onBackground = DeepInkBlack,
     onSurface = DeepInkBlack,
-    onSurfaceVariant = StormGray
+    onSurfaceVariant = StormGray,
+    outlineVariant = MistBorder
 )
 
 @Composable
